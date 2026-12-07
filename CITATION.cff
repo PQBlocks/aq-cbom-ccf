@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "@pqblocks/aq-cbom-ccf"
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/PQBlocks/aq-cbom-ccf"
+authors:
+  - name: "Govind Dubey"
+    email: "govinddubeycse+pqblocks@gmail.com"
+  - name: "The PQBlocks Authors"
+keywords:
+  - cbom
+  - cyclonedx
+  - ccf
+  - post-quantum
+  - pqc
+  - compliance
+abstract: "Validates Cryptographic Bills of Materials (CBOMs) against the Applied Quantum CBOM Profile and CCF Conformance Statement."

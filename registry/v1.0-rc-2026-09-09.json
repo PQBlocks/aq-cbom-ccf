@@ -1,0 +1,375 @@
+{
+  "version": "1.0-rc-2026-09-09",
+  "description": "Applied Quantum CBOM Profile v1.0-RC field registry, version-pinned alongside CCF Conformance Statement v1.0-RC. 50 property definitions across algorithm, conc, custody, entropy, fs, lineage, path, pki, and pqc namespaces.",
+  "properties": [
+    {
+      "name": "appliedquantum:algorithm:kem",
+      "dataType": "string",
+      "enum": ["ML-KEM-512", "ML-KEM-768", "ML-KEM-1024"],
+      "layers": ["Algorithm"],
+      "ccfLevels": ["L1"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:algorithm:signature",
+      "dataType": "string",
+      "enum": ["ML-DSA-44", "ML-DSA-65", "ML-DSA-87", "SLH-DSA-128", "SLH-DSA-192", "SLH-DSA-256"],
+      "layers": ["Algorithm"],
+      "ccfLevels": ["L1"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:conc:evidenceTier",
+      "dataType": "string",
+      "enum": ["internal", "external", "hybrid"],
+      "layers": ["Concentration"],
+      "ccfLevels": ["L1"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:conc:serviceRef",
+      "dataType": "string",
+      "layers": ["Concentration"],
+      "ccfLevels": ["L1"],
+      "multiValued": true
+    },
+    {
+      "name": "appliedquantum:pki:trustAnchorRef",
+      "dataType": "string",
+      "layers": ["Trust Root"],
+      "ccfLevels": ["L1"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:path:negotiatedOutcome",
+      "dataType": "string",
+      "layers": ["Protocol"],
+      "ccfLevels": ["L1"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:pqc:vulnerabilityStatus",
+      "dataType": "string",
+      "enum": ["vulnerable-shor", "weakened-grover", "not-known-quantum-vulnerable", "unknown"],
+      "layers": ["PQC Migration Governance"],
+      "ccfLevels": ["L1"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:custody:certificate",
+      "dataType": "string",
+      "layers": ["Custody"],
+      "ccfLevels": ["L2"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:custody:firmwareFamily",
+      "dataType": "string",
+      "layers": ["Custody"],
+      "ccfLevels": ["L2"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:custody:oemOrigin",
+      "dataType": "string",
+      "layers": ["Custody"],
+      "ccfLevels": ["L2"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:custody:platform",
+      "dataType": "string",
+      "layers": ["Custody"],
+      "ccfLevels": ["L2"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:conc:criticalityAuthorizesIrreversible",
+      "dataType": "boolean",
+      "layers": ["Concentration"],
+      "ccfLevels": ["L2"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:conc:criticalityDerivesKeys",
+      "dataType": "boolean",
+      "layers": ["Concentration"],
+      "ccfLevels": ["L2"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:conc:criticalityNoEquivalent",
+      "dataType": "boolean",
+      "layers": ["Concentration"],
+      "ccfLevels": ["L2"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:conc:criticalityNotRevocable",
+      "dataType": "boolean",
+      "layers": ["Concentration"],
+      "ccfLevels": ["L2"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:conc:criticalityPastHorizon",
+      "dataType": "boolean",
+      "layers": ["Concentration"],
+      "ccfLevels": ["L2"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:algorithm:keyAgreement",
+      "dataType": "boolean",
+      "layers": ["Algorithm"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:algorithm:keyAgreementKeyCustody",
+      "dataType": "boolean",
+      "layers": ["Algorithm"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:algorithm:keyAgreementTargetPct",
+      "dataType": "number",
+      "format": "percentage",
+      "layers": ["Algorithm"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:entropy:drbgSpecification",
+      "dataType": "string",
+      "layers": ["Key Generation"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:entropy:esvCertificate",
+      "dataType": "string",
+      "layers": ["Key Generation"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:entropy:evidence",
+      "dataType": "string",
+      "layers": ["Key Generation"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:entropy:generationDesign",
+      "dataType": "string",
+      "layers": ["Key Generation"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:entropy:sourceDesign",
+      "dataType": "string",
+      "layers": ["Key Generation"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:lineage:cmvpCertificate",
+      "dataType": "string",
+      "layers": ["Lineage"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:lineage:disclosureStatus",
+      "dataType": "string",
+      "layers": ["Lineage"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:lineage:evidence",
+      "dataType": "string",
+      "layers": ["Lineage"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:pki:crossSignedBy",
+      "dataType": "string",
+      "layers": ["Trust Root"],
+      "ccfLevels": ["L3"],
+      "multiValued": true
+    },
+    {
+      "name": "appliedquantum:pki:trustAnchorOperator",
+      "dataType": "string",
+      "enum": ["internal", "external", "hybrid"],
+      "layers": ["Trust Root"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:path:counterpartyClass",
+      "dataType": "string",
+      "enum": ["population", "enterprise", "government"],
+      "layers": ["Protocol"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:path:counterpartyRef",
+      "dataType": "string",
+      "layers": ["Protocol"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:path:counterpartyStateReason",
+      "dataType": "string",
+      "layers": ["Protocol"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:path:counterpartyTargetState",
+      "dataType": "string",
+      "layers": ["Protocol"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:path:keyCustodyPlatform",
+      "dataType": "boolean",
+      "layers": ["Protocol"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:path:keyCustodyPlatformKeyAgreement",
+      "dataType": "boolean",
+      "layers": ["Protocol"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:path:keyCustodyPlatformTargetPct",
+      "dataType": "number",
+      "format": "percentage",
+      "layers": ["Protocol"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:path:observationWindow",
+      "dataType": "string",
+      "layers": ["Protocol"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:path:pathId",
+      "dataType": "string",
+      "layers": ["Protocol"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:path:populationTargetPct",
+      "dataType": "number",
+      "format": "percentage",
+      "layers": ["Protocol"],
+      "ccfLevels": ["L3"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:fs:crossBorder",
+      "dataType": "boolean",
+      "layers": ["Sector"],
+      "ccfLevels": ["L4"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:fs:interopConstraint",
+      "dataType": "string",
+      "layers": ["Sector"],
+      "ccfLevels": ["L4"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:fs:paymentContext",
+      "dataType": "boolean",
+      "layers": ["Sector"],
+      "ccfLevels": ["L4"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:pqc:disallowedAfter",
+      "dataType": "string",
+      "format": "date",
+      "layers": ["PQC Migration Governance"],
+      "ccfLevels": ["L5"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:pqc:hndlExposure",
+      "dataType": "string",
+      "enum": ["yes", "no", "unknown", "not-applicable"],
+      "layers": ["PQC Migration Governance"],
+      "ccfLevels": ["L5"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:pqc:horizonSource",
+      "dataType": "string",
+      "enum": ["nist-ir-8547", "cnsa-2.0", "us-eo-14412", "uk-ncsc", "eu-roadmap", "sector", "internal"],
+      "layers": ["PQC Migration Governance"],
+      "ccfLevels": ["L5"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:pqc:migrationStatus",
+      "dataType": "string",
+      "enum": ["not-started", "planned", "in-progress", "hybrid-deployed", "pqc-only", "not-applicable"],
+      "layers": ["PQC Migration Governance"],
+      "ccfLevels": ["L5"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:pqc:regulatoryMapping",
+      "dataType": "string",
+      "layers": ["PQC Migration Governance"],
+      "ccfLevels": ["L5"],
+      "multiValued": true
+    },
+    {
+      "name": "appliedquantum:conc:assessmentDate",
+      "dataType": "string",
+      "format": "date",
+      "layers": ["Concentration"],
+      "ccfLevels": ["L6"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:conc:discoveryCoverage",
+      "dataType": "string",
+      "layers": ["Concentration"],
+      "ccfLevels": ["L6"],
+      "multiValued": false
+    },
+    {
+      "name": "appliedquantum:conc:discoveryMethod",
+      "dataType": "string",
+      "layers": ["Concentration"],
+      "ccfLevels": ["L6"],
+      "multiValued": false
+    }
+  ],
+  "multiValued": [
+    "appliedquantum:conc:serviceRef",
+    "appliedquantum:pki:crossSignedBy",
+    "appliedquantum:pqc:regulatoryMapping"
+  ]
+}

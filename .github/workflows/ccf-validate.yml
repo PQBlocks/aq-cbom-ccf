@@ -1,0 +1,39 @@
+name: CCF Validation
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  ccf-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install dependencies
+        run: npm ci
+      - name: Kill test - incomplete L3 CBOM must be rejected (exit 1)
+        run: |
+          set +e
+          node dist/src/cli.js validate --bom test/fixtures/ccf-ready-l3-missing-field.json --level L3 --format json
+          rc=$?
+          set -e
+          if [ "$rc" -ne 1 ]; then
+            echo "FAIL: expected exit 1 for incomplete CBOM, got $rc"
+            exit 1
+          fi
+      - name: Kill test - malformed L3 CBOM must be rejected (exit 1)
+        run: |
+          set +e
+          node dist/src/cli.js validate --bom test/fixtures/ccf-ready-l3-malformed.json --level L3 --format json
+          rc=$?
+          set -e
+          if [ "$rc" -ne 1 ]; then
+            echo "FAIL: expected exit 1 for malformed CBOM, got $rc"
+            exit 1
+          fi

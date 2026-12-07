@@ -1,0 +1,52 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "name": "test-app",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "example-lib",
+      "version": "1.0.0",
+      "properties": [
+        {
+          "name": "appliedquantum:path:counterpartyClass",
+          "value": "population"
+        },
+        {
+          "name": "appliedquantum:algorithm:kem",
+          "value": "ML-KEM-768"
+        },
+        {
+          "name": "appliedquantum:algorithm:signature",
+          "value": "ML-DSA-65"
+        },
+        {
+          "name": "appliedquantum:path:keyCustodyPlatform",
+          "value": true
+        },
+        {
+          "name": "appliedquantum:algorithm:keyAgreement",
+          "value": true
+        },
+        {
+          "name": "appliedquantum:path:keyCustodyPlatformTargetPct",
+          "value": 75
+        },
+        {
+          "name": "appliedquantum:algorithm:keyAgreementTargetPct",
+          "value": 80
+        },
+        {
+          "name": "appliedquantum:algorithm:keyAgreementKeyCustody",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

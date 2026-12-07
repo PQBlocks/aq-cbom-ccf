@@ -1,0 +1,64 @@
+{
+  "name": "@pqblocks/aq-cbom-ccf",
+  "version": "0.1.0",
+  "description": "Validates Cryptographic Bills of Materials (CBOMs) against the Applied Quantum CBOM Profile and CCF Conformance Statement",
+  "license": "Apache-2.0",
+  "author": "Govind Dubey <govinddubeycse+pqblocks@gmail.com> (https://github.com/MrGovindDubey)",
+  "maintainers": [
+    "Govind Dubey <govinddubeycse+pqblocks@gmail.com>"
+  ],
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "bin": {
+    "aq-cbom-ccf": "./dist/src/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "ccf-conformance-statement-reference": "1.0-rc-2026-09-09",
+  "files": [
+    "dist/",
+    "registry/",
+    "quickstart.js",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "CHANGELOG.md",
+    "test/fixtures/"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"import('node:fs').then((fs) => fs.chmodSync('dist/src/cli.js', 0o755))\"",
+    "test": "node --test --experimental-strip-types --experimental-test-coverage 'tests/**/*.test.{ts,js,mjs,cjs}'",
+    "test:watch": "node --watch --test --experimental-strip-types --experimental-test-coverage 'tests/**/*.test.{ts,js,mjs,cjs}'",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@cyclonedx/cyclonedx-library": "^10.5.1",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "cbom",
+    "cyclonedx",
+    "pqc",
+    "quantum",
+    "ccf",
+    "compliance",
+    "validation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PQBlocks/aq-cbom-ccf"
+  },
+  "bugs": {
+    "url": "https://github.com/PQBlocks/aq-cbom-ccf/issues"
+  },
+  "homepage": "https://github.com/PQBlocks/aq-cbom-ccf#readme"
+}
