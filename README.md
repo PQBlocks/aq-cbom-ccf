@@ -3,6 +3,8 @@
 [![Status: Stable](https://img.shields.io/badge/status-Stable-059669.svg)](https://pqblocks.github.io)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![Node.js >=20](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org/)
+[![npm version](https://img.shields.io/npm/v/@pqblocks/aq-cbom-ccf.svg)](https://www.npmjs.com/package/@pqblocks/aq-cbom-ccf)
+[![Docs](https://img.shields.io/badge/docs-pqblocks.github.io-059669.svg)](https://pqblocks.github.io/packages/aq-cbom-ccf/)
 
 Validates CycloneDX 1.6 Cryptographic Bills of Materials (CBOMs) against the **Applied Quantum CBOM Profile** and the **Cryptographic Concentration Framework (CCF) Conformance Statement** (`v1.0-rc-2026-09-09`) across conformance levels `L1`–`L6` and `all`.
 
@@ -17,6 +19,8 @@ Validates CycloneDX 1.6 Cryptographic Bills of Materials (CBOMs) against the **A
 ```bash
 npm install @pqblocks/aq-cbom-ccf
 ```
+
+Package & documentation: [npm (`@pqblocks/aq-cbom-ccf`)](https://www.npmjs.com/package/@pqblocks/aq-cbom-ccf) · [PQBlocks Docs](https://pqblocks.github.io/packages/aq-cbom-ccf/)
 
 **Note**: This package is ESM-only (`"type": "module"`) and requires Node.js `>=20.0.0`. Use ES `import` syntax; CommonJS `require()` is not supported.
 
